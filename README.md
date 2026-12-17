@@ -6,11 +6,16 @@
 An object oriented game in which the player uses a mouse-guided player character to catch fish (via net projectiles), rack up points, and prevent fish from reaching the bottom of the screen. The player (A diver gif) uses nets to catch fish. The Timer class is used to cue the fish and powerups at (ir)regular intervals. There are three types of powerups: One that boots speed (the amount of lag between mouse movement and player movement is reduced), one that increases the maximum amount of ammo the player can hold (which recharges automatically), and one that heals the player.
 
 ### How to Run
-Built with Processing./n
+Built with Processing.
+
 Processing version: 4.0.1
+
 Main sketch and project folder: FishFinders.pde
+
 Required libraries: 
+
 processing.sound.*
+
 gifAnimation.*
 
 The source code can be dowloaded at the bottom of this page. Install the required libraries in the documents folder of your computer, and then open the FishFinders.pde
