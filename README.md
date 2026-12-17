@@ -1,6 +1,6 @@
 # Marco DalCanto's Game Development Portfolio 2026
 
-## FishFinders - in progress
+## FishFinders
 
 ### Game Overview
 An object oriented game in which the player uses a mouse-guided player character to catch fish (via net projectiles), rack up points, and prevent fish from reaching the bottom of the screen. The player (A diver gif) uses nets to catch fish. The Timer class is used to cue the fish and powerups at (ir)regular intervals. There are three types of powerups: One that boots speed (the amount of lag between mouse movement and player movement is reduced), one that increases the maximum amount of ammo the player can hold (which recharges automatically), and one that heals the player.
@@ -36,3 +36,16 @@ The space button starts the game from off the start-screen, and the left-mouse b
 
 ## FishFinders source code
 [Link for Source Code](https://github.com/MarcoD-byte/Game-dev1/tree/main/src/FishFinders)
+
+## Game 2: Culinary Carnage
+
+This is an object based game created in collaboration with Jonah Gong, Sarah Zhang, and Franklin Roth. The player must progress from left to right through multiple levels, using WASD, space, shift, and 'e' to move, dash, attack and heal before confronting the boss and completing the game. 
+
+### How to Run
+Built with Processing.
+Processing version: 4.0.1
+Main sketch and project folder: CulinaryCarnage.pde
+Required libraries: 
+gifAnimation.*
+
+![
