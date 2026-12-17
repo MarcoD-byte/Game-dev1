@@ -50,5 +50,8 @@ gifAnimation.*
 
 ![Gameplay](https://github.com/MarcoD-byte/Game-dev1/blob/main/images/CCstartScreen.png)
 
+### Culinary Carnage Source Code
+[Source Code](https://github.com/MarcoD-byte/culinarycarnage/tree/main/src/CulinaryCarnage)
+
 ![Starting Screen](https://github.com/MarcoD-byte/Game-dev1/blob/main/images/CCstartScreen.png)
 
