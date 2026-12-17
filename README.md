@@ -48,4 +48,7 @@ Main sketch and project folder: CulinaryCarnage.pde
 Required libraries: 
 gifAnimation.*
 
-![
+![Gameplay](https://github.com/MarcoD-byte/Game-dev1/blob/main/images/CCstartScreen.png)
+
+![Starting Screen](https://github.com/MarcoD-byte/Game-dev1/blob/main/images/CCstartScreen.png)
+
