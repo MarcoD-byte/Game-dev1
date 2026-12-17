@@ -47,10 +47,15 @@ This is an object based game created in collaboration with Jonah Gong, Sarah Zha
 
 ### How to Run
 Built with Processing.
+
 Processing version: 4.0.1
+
 Main sketch and project folder: CulinaryCarnage.pde
+
 Required libraries: 
+
 gifAnimation.*
+
 
 ![Gameplay](https://github.com/MarcoD-byte/Game-dev1/blob/main/images/CCstartScreen.png)
 
