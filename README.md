@@ -34,8 +34,7 @@ The space button starts the game from off the start-screen, and the left-mouse b
 ![GameOverScreen](https://github.com/MarcoD-byte/Game-dev1/blob/main/images/gameover.png?raw=true)
 
 
-### FishFinders source code
-[Link for Source Code](https://github.com/MarcoD-byte/Game-dev1/tree/main/src/FishFinders)
+### [FishFinders source code](https://github.com/MarcoD-byte/Game-dev1/tree/main/src/FishFinders)
 
 ## Game 2: Culinary Carnage
 
